@@ -1,0 +1,5 @@
+Thời gian tạo báo cáo: 2026-06-15 21:24:21
+Tổng số sinh viên: 3
+Số sinh viên đạt yêu cầu: 2
+Số sinh viên cần cải thiện: 1
+>> Đã xuất báo cáo ra file learning_report.txt
